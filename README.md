@@ -1,7 +1,8 @@
 ## DESCRIPTION
-this project is meant to load the dataset and help me learn how to clean data 
-and use it in training the model for better responses 
-## INSTRUCTIONS
+THIS project is meant to predict the grades of the students based on a dataset
+you first do data cleaning  and after that you train your model and the model used is Decision tree because 
+the  model will predict in binary form pass or fail
+## INSTRUCTIONS:
  
  ## Clone the repository
  git clone https://github.com/benishimwa239-a11y/Machine_learning
